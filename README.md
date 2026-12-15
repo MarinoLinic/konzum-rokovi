@@ -16,3 +16,5 @@ Različita pakiranja ostala su zasebna, ponovljeni datumi spojeni. Gramaže koje
 Za provjeru na polici: Amor di Pane Grissini s rokom 09.06.2027. ima nesigurnu pripadnost okusa/fotografije; Hrusty Chips Classic ima rok prepisan s transportne kutije. Oba su označena u pregledu. Fotografije su povijesni zapis, ne trenutačno stanje zaliha.
 
 Provjereno na računalu i telefonu: kategorije, pretraga, filteri, prazni rezultati i uvećanje fotografije. Objavljena verzija koristi relativne putanje i nema vanjske ovisnosti.
+
+Online pregled: https://marinolinic.github.io/konzum-rokovi/
