@@ -1,0 +1,6152 @@
+[
+  {
+    "id": "p001",
+    "brand": "Chio",
+    "name": "Čipi čips Ultra Rebrasti – sol i papar",
+    "size": "120 g",
+    "dates": [
+      "2027-01-30"
+    ],
+    "sources": [
+      "IMG_20261214_201157.jpg",
+      "IMG_20261214_201203.jpg"
+    ],
+    "note": "",
+    "photoIndex": 1,
+    "category": "Grickalice",
+    "image": "slike-v2/p001.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261214_201157.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p005",
+    "brand": "Chio",
+    "name": "Tip Top – Pizza Style",
+    "size": "45 g",
+    "dates": [
+      "2027-01-27"
+    ],
+    "sources": [
+      "IMG_20261214_201530.jpg",
+      "IMG_20261214_201532.jpg"
+    ],
+    "note": "",
+    "photoIndex": 5,
+    "category": "Grickalice",
+    "image": "slike-v2/p005.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261214_201532.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p007",
+    "brand": "Lay’s",
+    "name": "Salted",
+    "size": "130 g",
+    "dates": [
+      "2027-02-14"
+    ],
+    "sources": [
+      "IMG_20261214_201626.jpg",
+      "IMG_20261214_201627.jpg"
+    ],
+    "note": "",
+    "photoIndex": 7,
+    "category": "Grickalice",
+    "image": "slike-v2/p007.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261214_201627.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p008",
+    "brand": "Lay’s",
+    "name": "Piquant Paprika",
+    "size": "130 g",
+    "dates": [
+      "2027-02-07"
+    ],
+    "sources": [
+      "IMG_20261214_201640.jpg"
+    ],
+    "note": "",
+    "photoIndex": 8,
+    "category": "Grickalice",
+    "image": "slike-v2/p008.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261214_201640.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p010",
+    "brand": "Chio",
+    "name": "Tip Top – Veseli prijatelji",
+    "size": "45 g",
+    "dates": [
+      "2027-02-13"
+    ],
+    "sources": [
+      "IMG_20261214_201912.jpg",
+      "IMG_20261214_201914.jpg"
+    ],
+    "note": "",
+    "photoIndex": 10,
+    "category": "Grickalice",
+    "image": "slike-v2/p010.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261214_201914.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p012",
+    "brand": "Lay’s",
+    "name": "Mega Pack – Piquant Paprika",
+    "size": "",
+    "dates": [
+      "2027-02-07"
+    ],
+    "sources": [
+      "IMG_20261214_202235.jpg",
+      "IMG_20261214_202237.jpg"
+    ],
+    "note": "",
+    "photoIndex": 12,
+    "category": "Grickalice",
+    "image": "slike-v2/p012.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261214_202237.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p013",
+    "brand": "Lay’s",
+    "name": "Mega Pack – Salted",
+    "size": "200 g",
+    "dates": [
+      "2027-02-07"
+    ],
+    "sources": [
+      "IMG_20261214_202249.jpg",
+      "IMG_20261214_202251.jpg"
+    ],
+    "note": "",
+    "photoIndex": 13,
+    "category": "Grickalice",
+    "image": "slike-v2/p013.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261214_202249.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p016",
+    "brand": "Hrusty",
+    "name": "Tortilla Chips – Barbecue",
+    "size": "",
+    "dates": [
+      "2027-01-10"
+    ],
+    "sources": [
+      "IMG_20261214_202525.jpg",
+      "IMG_20261214_202529.jpg"
+    ],
+    "note": "",
+    "photoIndex": 16,
+    "category": "Grickalice",
+    "image": "slike-v2/p016.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261214_202529.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p018",
+    "brand": "Takis",
+    "name": "Fuego",
+    "size": "90 g",
+    "dates": [
+      "2027-04-24"
+    ],
+    "sources": [
+      "IMG_20261214_202541.jpg",
+      "IMG_20261214_202542.jpg",
+      "IMG_20261214_202545.jpg",
+      "IMG_20261214_202546.jpg",
+      "IMG_20261214_202553.jpg",
+      "IMG_20261214_202555.jpg",
+      "IMG_20261214_202607.jpg",
+      "IMG_20261214_202611.jpg",
+      "IMG_20261214_202612.jpg",
+      "IMG_20261214_202616.jpg",
+      "IMG_20261214_202618.jpg",
+      "IMG_20261214_202619.jpg",
+      "IMG_20261214_202622.jpg",
+      "IMG_20261214_202624.jpg",
+      "IMG_20261214_202625.jpg",
+      "IMG_20261214_202628.jpg",
+      "IMG_20261214_202630.jpg",
+      "IMG_20261214_202632.jpg",
+      "IMG_20261214_202633.jpg"
+    ],
+    "note": "",
+    "photoIndex": 18,
+    "category": "Grickalice",
+    "image": "slike-v2/p018.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261214_202542.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p036",
+    "brand": "Lay’s",
+    "name": "Extra Pack – Piquant Paprika",
+    "size": "260 g (2 × 130 g)",
+    "dates": [
+      "2027-02-07"
+    ],
+    "sources": [
+      "IMG_20261214_202702.jpg"
+    ],
+    "note": "",
+    "photoIndex": 36,
+    "category": "Grickalice",
+    "image": "slike-v2/p036.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261214_202702.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p037",
+    "brand": "Doritos",
+    "name": "Taco (F1 Edition)",
+    "size": "",
+    "dates": [
+      "2027-01-11"
+    ],
+    "sources": [
+      "IMG_20261214_203116.jpg"
+    ],
+    "note": "",
+    "photoIndex": 37,
+    "category": "Grickalice",
+    "image": "slike-v2/p037.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261214_203116.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p039",
+    "brand": "Balconi",
+    "name": "Wafers – cacao",
+    "size": "175 g",
+    "dates": [
+      "2027-09-28"
+    ],
+    "sources": [
+      "IMG_20261215_150613.jpg",
+      "IMG_20261215_150616.jpg",
+      "IMG_20261215_151707.jpg",
+      "IMG_20261215_151709.jpg",
+      "IMG_20261215_151718.jpg",
+      "IMG_20261215_151719.jpg"
+    ],
+    "note": "",
+    "photoIndex": 39,
+    "category": "Slatkiši",
+    "image": "slike-v2/p039.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_150616.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.28,
+        1,
+        0.7
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p040",
+    "brand": "Manner",
+    "name": "Tartlets – Choco Brownie",
+    "size": "400 g",
+    "dates": [
+      "2027-09-27"
+    ],
+    "sources": [
+      "IMG_20261215_150637.jpg"
+    ],
+    "note": "",
+    "photoIndex": 40,
+    "category": "Slatkiši",
+    "image": "slike-v2/p040.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_150637.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p041",
+    "brand": "Manner",
+    "name": "Tartlets – Hazelnut",
+    "size": "400 g",
+    "dates": [
+      "2027-10-20"
+    ],
+    "sources": [
+      "IMG_20261215_150650.jpg"
+    ],
+    "note": "",
+    "photoIndex": 41,
+    "category": "Slatkiši",
+    "image": "slike-v2/p041.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_150650.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p043",
+    "brand": "Manner",
+    "name": "Snack minis – milk hazelnut",
+    "size": "300 g",
+    "dates": [
+      "2027-02-26"
+    ],
+    "sources": [
+      "IMG_20261215_150709.jpg",
+      "IMG_20261215_150711.jpg"
+    ],
+    "note": "",
+    "photoIndex": 43,
+    "category": "Slatkiši",
+    "image": "slike-v2/p043.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_150711.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p044",
+    "brand": "Manner",
+    "name": "Hazelnut Dark Chocolate",
+    "size": "400 g",
+    "dates": [
+      "2027-11-14"
+    ],
+    "sources": [
+      "IMG_20261215_150725.jpg"
+    ],
+    "note": "",
+    "photoIndex": 44,
+    "category": "Slatkiši",
+    "image": "slike-v2/p044.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_150725.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p045",
+    "brand": "Manner",
+    "name": "Allerlei – medenjaci",
+    "size": "500 g",
+    "dates": [
+      "2027-09-30"
+    ],
+    "sources": [
+      "IMG_20261215_150742.jpg",
+      "IMG_20261215_150746.jpg"
+    ],
+    "note": "",
+    "photoIndex": 45,
+    "category": "Slatkiši",
+    "image": "slike-v2/p045.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_150742.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p047",
+    "brand": "Manner",
+    "name": "Belvedere",
+    "size": "400 g",
+    "dates": [
+      "2027-02-18"
+    ],
+    "sources": [
+      "IMG_20261215_150810.jpg",
+      "IMG_20261215_150814.jpg",
+      "IMG_20261215_150816.jpg"
+    ],
+    "note": "",
+    "photoIndex": 47,
+    "category": "Slatkiši",
+    "image": "slike-v2/p047.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_150810.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p050",
+    "brand": "Gran Cereale",
+    "name": "Riso & Cornflakes",
+    "size": "230 g",
+    "dates": [
+      "2027-06-13"
+    ],
+    "sources": [
+      "IMG_20261215_150834.jpg",
+      "IMG_20261215_150838.jpg"
+    ],
+    "note": "",
+    "photoIndex": 50,
+    "category": "Slatkiši",
+    "image": "slike-v2/p050.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_150834.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.24,
+        1,
+        0.75
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p053",
+    "brand": "Gran Cereale",
+    "name": "Frutta",
+    "size": "250 g",
+    "dates": [
+      "2027-06-07"
+    ],
+    "sources": [
+      "IMG_20261215_150859.jpg",
+      "IMG_20261215_150902.jpg"
+    ],
+    "note": "",
+    "photoIndex": 53,
+    "category": "Slatkiši",
+    "image": "slike-v2/p053.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_150902.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.23,
+        1,
+        0.74
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p055",
+    "brand": "Dulcetti",
+    "name": "Dolci Cereali – Classic",
+    "size": "250 g",
+    "dates": [
+      "2027-11-03"
+    ],
+    "sources": [
+      "IMG_20261215_150915.jpg",
+      "IMG_20261215_150916.jpg",
+      "IMG_20261215_150929.jpg"
+    ],
+    "note": "",
+    "photoIndex": 55,
+    "category": "Slatkiši",
+    "image": "slike-v2/p055.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_150916.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.24,
+        1,
+        0.78
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p057",
+    "brand": "Lotus",
+    "name": "Biscoff – 8 snack packs",
+    "size": "124 g",
+    "dates": [
+      "2027-10-17"
+    ],
+    "sources": [
+      "IMG_20261215_150933.jpg",
+      "IMG_20261215_150939.jpg",
+      "IMG_20261215_150942.jpg"
+    ],
+    "note": "",
+    "photoIndex": 57,
+    "category": "Slatkiši",
+    "image": "slike-v2/p057.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_150933.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p063",
+    "brand": "Finesse",
+    "name": "Cookies – hazelnut cream",
+    "size": "",
+    "dates": [
+      "2027-09-30"
+    ],
+    "sources": [
+      "IMG_20261215_150957.jpg",
+      "IMG_20261215_151012.jpg",
+      "IMG_20261215_151020.jpg",
+      "IMG_20261215_151023.jpg"
+    ],
+    "note": "",
+    "photoIndex": 63,
+    "category": "Slatkiši",
+    "image": "slike-v2/p063.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151023.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p064",
+    "brand": "Finesse",
+    "name": "Cookies – cocoa cream",
+    "size": "",
+    "dates": [
+      "2027-04-30"
+    ],
+    "sources": [
+      "IMG_20261215_151031.jpg",
+      "IMG_20261215_151036.jpg"
+    ],
+    "note": "",
+    "photoIndex": 64,
+    "category": "Slatkiši",
+    "image": "slike-v2/p064.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151031.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.19,
+        1,
+        0.75
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p066",
+    "brand": "Grisbì",
+    "name": "Cioccolato",
+    "size": "135 g",
+    "dates": [
+      "2027-05"
+    ],
+    "sources": [
+      "IMG_20261215_151051.jpg",
+      "IMG_20261215_151054.jpg"
+    ],
+    "note": "",
+    "photoIndex": 66,
+    "category": "Slatkiši",
+    "image": "slike-v2/p066.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151051.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.21,
+        1,
+        0.76
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p068",
+    "brand": "Grisbì",
+    "name": "Nocciola",
+    "size": "135 g",
+    "dates": [
+      "2027-06"
+    ],
+    "sources": [
+      "IMG_20261215_151101.jpg",
+      "IMG_20261215_151106.jpg"
+    ],
+    "note": "",
+    "photoIndex": 68,
+    "category": "Slatkiši",
+    "image": "slike-v2/p068.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151101.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.21,
+        1,
+        0.78
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p070",
+    "brand": "Gran Cereale",
+    "name": "Classico – multipack",
+    "size": "500 g (2 × 250 g)",
+    "dates": [
+      "2027-04-10"
+    ],
+    "sources": [
+      "IMG_20261215_151117.jpg",
+      "IMG_20261215_151121.jpg"
+    ],
+    "note": "",
+    "photoIndex": 70,
+    "category": "Slatkiši",
+    "image": "slike-v2/p070.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151117.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.23,
+        1,
+        0.82
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p076",
+    "brand": "Gran Cereale",
+    "name": "Classico",
+    "size": "250 g",
+    "dates": [
+      "2027-04-24",
+      "2027-05-22"
+    ],
+    "sources": [
+      "IMG_20261215_151131.jpg",
+      "IMG_20261215_151133.jpg",
+      "IMG_20261215_151134.jpg",
+      "IMG_20261215_151144.jpg",
+      "IMG_20261215_151145.jpg",
+      "IMG_20261215_151150.jpg",
+      "IMG_20261215_151152.jpg"
+    ],
+    "note": "",
+    "photoIndex": 76,
+    "category": "Slatkiši",
+    "image": "slike-v2/p076.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151145.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.2,
+        1,
+        0.77
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p079",
+    "brand": "Gran Cereale",
+    "name": "Cioccolato",
+    "size": "230 g",
+    "dates": [
+      "2027-06-12"
+    ],
+    "sources": [
+      "IMG_20261215_151218.jpg",
+      "IMG_20261215_151220.jpg"
+    ],
+    "note": "",
+    "photoIndex": 79,
+    "category": "Slatkiši",
+    "image": "slike-v2/p079.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151218.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.24,
+        1,
+        0.75
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p081",
+    "brand": "Dulcetti",
+    "name": "Dolci Cereali – voće",
+    "size": "250 g",
+    "dates": [
+      "2027-11-06"
+    ],
+    "sources": [
+      "IMG_20261215_151239.jpg",
+      "IMG_20261215_151243.jpg"
+    ],
+    "note": "",
+    "photoIndex": 81,
+    "category": "Slatkiši",
+    "image": "slike-v2/p081.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151239.jpg",
+      "adjustments": {},
+      "rotation": 270,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p085",
+    "brand": "Lotus",
+    "name": "Biscoff Cream",
+    "size": "",
+    "dates": [
+      "2027-09-17"
+    ],
+    "sources": [
+      "IMG_20261215_151254.jpg",
+      "IMG_20261215_151301.jpg",
+      "IMG_20261215_151303.jpg"
+    ],
+    "note": "",
+    "photoIndex": 85,
+    "category": "Slatkiši",
+    "image": "slike-v2/p085.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151303.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.24,
+        1,
+        0.76
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p087",
+    "brand": "Leibniz",
+    "name": "Choco Minis",
+    "size": "100 g",
+    "dates": [
+      "2027-09-28"
+    ],
+    "sources": [
+      "IMG_20261215_151337.jpg",
+      "IMG_20261215_151339.jpg",
+      "IMG_20261215_152212.jpg",
+      "IMG_20261215_152215.jpg"
+    ],
+    "note": "",
+    "photoIndex": 87,
+    "category": "Slatkiši",
+    "image": "slike-v2/p087.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151339.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p089",
+    "brand": "Dulcetti",
+    "name": "Dolci Cereali – čokolada",
+    "size": "230 g",
+    "dates": [
+      "2027-10-16",
+      "2027-10-19"
+    ],
+    "sources": [
+      "IMG_20261215_151348.jpg",
+      "IMG_20261215_151350.jpg",
+      "IMG_20261215_151353.jpg",
+      "IMG_20261215_151414.jpg",
+      "IMG_20261215_151421.jpg"
+    ],
+    "note": "",
+    "photoIndex": 89,
+    "category": "Slatkiši",
+    "image": "slike-v2/p089.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151350.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.18,
+        1,
+        0.78
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p093",
+    "brand": "Loacker",
+    "name": "Tortina White",
+    "size": "",
+    "dates": [
+      "2027-09"
+    ],
+    "sources": [
+      "IMG_20261215_151433.jpg",
+      "IMG_20261215_151442.jpg"
+    ],
+    "note": "",
+    "photoIndex": 93,
+    "category": "Slatkiši",
+    "image": "slike-v2/p093.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151433.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.03,
+        0.22,
+        1,
+        0.82
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p095",
+    "brand": "Loacker",
+    "name": "Thins – Napolitaner Hazelnut",
+    "size": "",
+    "dates": [
+      "2028-03"
+    ],
+    "sources": [
+      "IMG_20261215_151511.jpg",
+      "IMG_20261215_151515.jpg"
+    ],
+    "note": "",
+    "photoIndex": 95,
+    "category": "Slatkiši",
+    "image": "slike-v2/p095.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151511.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.24,
+        1,
+        0.78
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p098",
+    "brand": "Loacker",
+    "name": "Classic – Napolitaner",
+    "size": "",
+    "dates": [
+      "2027-12",
+      "2028-04"
+    ],
+    "sources": [
+      "IMG_20261215_151521.jpg",
+      "IMG_20261215_151530.jpg",
+      "IMG_20261215_151533.jpg"
+    ],
+    "note": "",
+    "photoIndex": 98,
+    "category": "Slatkiši",
+    "image": "slike-v2/p098.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151530.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.17,
+        1,
+        0.76
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p102",
+    "brand": "Loacker",
+    "name": "Thins – Dark Chocolate",
+    "size": "",
+    "dates": [
+      "2028-01"
+    ],
+    "sources": [
+      "IMG_20261215_151547.jpg",
+      "IMG_20261215_151551.jpg",
+      "IMG_20261215_151630.jpg",
+      "IMG_20261215_151634.jpg"
+    ],
+    "note": "",
+    "photoIndex": 102,
+    "category": "Slatkiši",
+    "image": "slike-v2/p102.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151630.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.17,
+        1,
+        0.79
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p104",
+    "brand": "Loacker",
+    "name": "Classic – Double Choc",
+    "size": "",
+    "dates": [
+      "2027-12"
+    ],
+    "sources": [
+      "IMG_20261215_151651.jpg",
+      "IMG_20261215_151654.jpg",
+      "IMG_20261215_151701.jpg"
+    ],
+    "note": "",
+    "photoIndex": 104,
+    "category": "Slatkiši",
+    "image": "slike-v2/p104.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151651.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.13,
+        1,
+        0.75
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p114",
+    "brand": "Balconi",
+    "name": "Wafers – nocciola",
+    "size": "175 g",
+    "dates": [
+      "2027-09-28"
+    ],
+    "sources": [
+      "IMG_20261215_151726.jpg",
+      "IMG_20261215_151728.jpg",
+      "IMG_20261215_151733.jpg",
+      "IMG_20261215_151734.jpg"
+    ],
+    "note": "",
+    "photoIndex": 114,
+    "category": "Slatkiši",
+    "image": "slike-v2/p114.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151734.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.12,
+        1,
+        0.71
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p115",
+    "brand": "Balconi",
+    "name": "Wafers – vaniglia",
+    "size": "175 g",
+    "dates": [
+      "2027-09-28"
+    ],
+    "sources": [
+      "IMG_20261215_151738.jpg",
+      "IMG_20261215_151741.jpg"
+    ],
+    "note": "",
+    "photoIndex": 115,
+    "category": "Slatkiši",
+    "image": "slike-v2/p115.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151738.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.17,
+        1,
+        0.8
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p117",
+    "brand": "Milka",
+    "name": "Choco Mini Stars",
+    "size": "",
+    "dates": [
+      "2027-05-04"
+    ],
+    "sources": [
+      "IMG_20261215_151752.jpg",
+      "IMG_20261215_151800.jpg"
+    ],
+    "note": "",
+    "photoIndex": 117,
+    "category": "Slatkiši",
+    "image": "slike-v2/p117.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151752.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.14,
+        1,
+        0.83
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p122",
+    "brand": "Milka",
+    "name": "White Choco Mini Stars",
+    "size": "",
+    "dates": [
+      "2027-05-04"
+    ],
+    "sources": [
+      "IMG_20261215_151812.jpg",
+      "IMG_20261215_151817.jpg",
+      "IMG_20261215_151826.jpg",
+      "IMG_20261215_151828.jpg"
+    ],
+    "note": "",
+    "photoIndex": 122,
+    "category": "Slatkiši",
+    "image": "slike-v2/p122.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151828.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.13,
+        1,
+        0.78
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p123",
+    "brand": "Milka",
+    "name": "Tender Cow",
+    "size": "",
+    "dates": [
+      "2027-06-17"
+    ],
+    "sources": [
+      "IMG_20261215_151835.jpg",
+      "IMG_20261215_151839.jpg"
+    ],
+    "note": "",
+    "photoIndex": 123,
+    "category": "Slatkiši",
+    "image": "slike-v2/p123.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151835.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.14,
+        1,
+        0.78
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p127",
+    "brand": "Milka",
+    "name": "Choco & Cake",
+    "size": "",
+    "dates": [
+      "2027-04-08"
+    ],
+    "sources": [
+      "IMG_20261215_151902.jpg",
+      "IMG_20261215_151904.jpg",
+      "IMG_20261215_151934.jpg",
+      "IMG_20261215_151938.jpg"
+    ],
+    "note": "",
+    "photoIndex": 127,
+    "category": "Slatkiši",
+    "image": "slike-v2/p127.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_151934.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.13,
+        1,
+        0.8
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p129",
+    "brand": "belVita",
+    "name": "Soft Bakes – Chocolate",
+    "size": "250 g",
+    "dates": [
+      "2027-04-20"
+    ],
+    "sources": [
+      "IMG_20261215_152021.jpg",
+      "IMG_20261215_152025.jpg"
+    ],
+    "note": "",
+    "photoIndex": 129,
+    "category": "Slatkiši",
+    "image": "slike-v2/p129.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152021.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p131",
+    "brand": "belVita",
+    "name": "Soft Bakes – Choco Hazelnut",
+    "size": "250 g",
+    "dates": [
+      "2027-05-14"
+    ],
+    "sources": [
+      "IMG_20261215_152041.jpg",
+      "IMG_20261215_152045.jpg"
+    ],
+    "note": "",
+    "photoIndex": 131,
+    "category": "Slatkiši",
+    "image": "slike-v2/p131.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152041.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p133",
+    "brand": "belVita",
+    "name": "Soft Bakes – Strawberry",
+    "size": "250 g",
+    "dates": [
+      "2027-05-07"
+    ],
+    "sources": [
+      "IMG_20261215_152055.jpg",
+      "IMG_20261215_152058.jpg"
+    ],
+    "note": "",
+    "photoIndex": 133,
+    "category": "Slatkiši",
+    "image": "slike-v2/p133.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152055.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p135",
+    "brand": "belVita",
+    "name": "Breakfast – Honey & Nut",
+    "size": "225 g",
+    "dates": [
+      "2027-07-20"
+    ],
+    "sources": [
+      "IMG_20261215_152106.jpg",
+      "IMG_20261215_152110.jpg",
+      "IMG_20261215_152117.jpg"
+    ],
+    "note": "",
+    "photoIndex": 135,
+    "category": "Slatkiši",
+    "image": "slike-v2/p135.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152106.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p138",
+    "brand": "belVita",
+    "name": "Breakfast – Milk & Cereals",
+    "size": "225 g",
+    "dates": [
+      "2027-06-15",
+      "2027-07-23"
+    ],
+    "sources": [
+      "IMG_20261215_152127.jpg",
+      "IMG_20261215_152131.jpg",
+      "IMG_20261215_152139.jpg",
+      "IMG_20261215_152150.jpg"
+    ],
+    "note": "",
+    "photoIndex": 138,
+    "category": "Slatkiši",
+    "image": "slike-v2/p138.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152127.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p142",
+    "brand": "belVita",
+    "name": "Breakfast – Chocolate",
+    "size": "225 g",
+    "dates": [
+      "2027-07-27"
+    ],
+    "sources": [
+      "IMG_20261215_152200.jpg",
+      "IMG_20261215_152202.jpg"
+    ],
+    "note": "",
+    "photoIndex": 142,
+    "category": "Slatkiši",
+    "image": "slike-v2/p142.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152200.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p146",
+    "brand": "Leibniz",
+    "name": "Choco",
+    "size": "125 g",
+    "dates": [
+      "2027-07-01"
+    ],
+    "sources": [
+      "IMG_20261215_152237.jpg",
+      "IMG_20261215_152241.jpg",
+      "IMG_20261215_152247.jpg"
+    ],
+    "note": "",
+    "photoIndex": 146,
+    "category": "Slatkiši",
+    "image": "slike-v2/p146.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152237.jpg",
+      "adjustments": {},
+      "rotation": 270,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p151",
+    "brand": "Leibniz",
+    "name": "Original Keks",
+    "size": "200 g",
+    "dates": [
+      "2027-05-31",
+      "2027-07-06"
+    ],
+    "sources": [
+      "IMG_20261215_152315.jpg",
+      "IMG_20261215_152318.jpg",
+      "IMG_20261215_152319.jpg",
+      "IMG_20261215_152343.jpg"
+    ],
+    "note": "",
+    "photoIndex": 151,
+    "category": "Slatkiši",
+    "image": "slike-v2/p151-corrected.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152319.jpg",
+      "adjustments": {},
+      "rotation": 270,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p155",
+    "brand": "Jaffa",
+    "name": "Kolači – Donuts Choco Cream",
+    "size": "75 g",
+    "dates": [
+      "2027-01-11",
+      "2027-02-18"
+    ],
+    "sources": [
+      "IMG_20261215_152357.jpg",
+      "IMG_20261215_152405.jpg",
+      "IMG_20261215_152409.jpg",
+      "IMG_20261215_152423.jpg",
+      "IMG_20261215_152427.jpg",
+      "IMG_20261215_152437.jpg"
+    ],
+    "note": "",
+    "photoIndex": 155,
+    "category": "Slatkiši",
+    "image": "slike-v2/p155.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152409.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.24,
+        1,
+        0.76
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p159",
+    "brand": "Jaffa",
+    "name": "Kolači – Brownie Choco",
+    "size": "75 g",
+    "dates": [
+      "2027-05-11"
+    ],
+    "sources": [
+      "IMG_20261215_152518.jpg",
+      "IMG_20261215_152524.jpg"
+    ],
+    "note": "",
+    "photoIndex": 159,
+    "category": "Slatkiši",
+    "image": "slike-v2/p159.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152518.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.14,
+        1,
+        0.88
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p161",
+    "brand": "Jaffa",
+    "name": "Kolači – Orange Choco",
+    "size": "60 g",
+    "dates": [
+      "2027-03-12",
+      "2027-04-18"
+    ],
+    "sources": [
+      "IMG_20261215_152600.jpg",
+      "IMG_20261215_152610.jpg",
+      "IMG_20261215_152613.jpg",
+      "IMG_20261215_152623.jpg",
+      "IMG_20261215_152626.jpg"
+    ],
+    "note": "",
+    "photoIndex": 161,
+    "category": "Slatkiši",
+    "image": "slike-v2/p161.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152600.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.12,
+        1,
+        0.85
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p167",
+    "brand": "Jaffa",
+    "name": "Kolači – Intense Brownie",
+    "size": "",
+    "dates": [
+      "2027-03-07"
+    ],
+    "sources": [
+      "IMG_20261215_152635.jpg",
+      "IMG_20261215_152637.jpg"
+    ],
+    "note": "",
+    "photoIndex": 167,
+    "category": "Slatkiši",
+    "image": "slike-v2/p167.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152637.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p172",
+    "brand": "Jaffa",
+    "name": "Kolači – Donuts Triple Choco",
+    "size": "58 g",
+    "dates": [
+      "2027-02-01"
+    ],
+    "sources": [
+      "IMG_20261215_152644.jpg",
+      "IMG_20261215_152647.jpg",
+      "IMG_20261215_152648.jpg",
+      "IMG_20261215_152654.jpg",
+      "IMG_20261215_152656.jpg"
+    ],
+    "note": "",
+    "photoIndex": 172,
+    "category": "Slatkiši",
+    "image": "slike-v2/p172.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152656.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p173",
+    "brand": "Koestlin",
+    "name": "Breakfast Biscuits – cereals & cranberry",
+    "size": "160 g",
+    "dates": [
+      "2027-04-24"
+    ],
+    "sources": [
+      "IMG_20261215_152857.jpg",
+      "IMG_20261215_152902.jpg",
+      "IMG_20261215_152903.jpg",
+      "IMG_20261215_152914.jpg"
+    ],
+    "note": "",
+    "photoIndex": 173,
+    "category": "Slatkiši",
+    "image": "slike-v2/p173.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152857.jpg",
+      "adjustments": {},
+      "rotation": 270,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p179",
+    "brand": "Koestlin",
+    "name": "Breakfast Biscuits – muesli & fruit",
+    "size": "160 g",
+    "dates": [
+      "2027-04-07"
+    ],
+    "sources": [
+      "IMG_20261215_152921.jpg",
+      "IMG_20261215_152923.jpg",
+      "IMG_20261215_152930.jpg"
+    ],
+    "note": "",
+    "photoIndex": 179,
+    "category": "Slatkiši",
+    "image": "slike-v2/p179.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152930.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p180",
+    "brand": "Koestlin",
+    "name": "Breakfast Biscuits – cereals & choco",
+    "size": "160 g",
+    "dates": [
+      "2027-04-09"
+    ],
+    "sources": [
+      "IMG_20261215_152935.jpg",
+      "IMG_20261215_152937.jpg"
+    ],
+    "note": "",
+    "photoIndex": 180,
+    "category": "Slatkiši",
+    "image": "slike-v2/p180.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152935.jpg",
+      "adjustments": {},
+      "rotation": 270,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p182",
+    "brand": "Koestlin",
+    "name": "Speculaas – kutija",
+    "size": "400 g",
+    "dates": [
+      "2027-11-25"
+    ],
+    "sources": [
+      "IMG_20261215_152948.jpg",
+      "IMG_20261215_152955.jpg",
+      "IMG_20261215_152959.jpg"
+    ],
+    "note": "",
+    "photoIndex": 182,
+    "category": "Slatkiši",
+    "image": "slike-v2/p182.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_152948.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p185",
+    "brand": "Koestlin",
+    "name": "Speculaas",
+    "size": "200 g",
+    "dates": [
+      "2027-11-10"
+    ],
+    "sources": [
+      "IMG_20261215_153007.jpg",
+      "IMG_20261215_153014.jpg"
+    ],
+    "note": "",
+    "photoIndex": 185,
+    "category": "Slatkiši",
+    "image": "slike-v2/p185.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153007.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p187",
+    "brand": "Finesse",
+    "name": "Wafer Rolls – cocoa",
+    "size": "150 g",
+    "dates": [
+      "2027-10-09"
+    ],
+    "sources": [
+      "IMG_20261215_153019.jpg",
+      "IMG_20261215_153021.jpg"
+    ],
+    "note": "",
+    "photoIndex": 187,
+    "category": "Slatkiši",
+    "image": "slike-v2/p187.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153019.jpg",
+      "adjustments": {},
+      "rotation": 180,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p189",
+    "brand": "Finesse",
+    "name": "Wafer Rolls – hazelnut-peanut",
+    "size": "150 g",
+    "dates": [
+      "2027-10-09"
+    ],
+    "sources": [
+      "IMG_20261215_153027.jpg",
+      "IMG_20261215_153030.jpg"
+    ],
+    "note": "",
+    "photoIndex": 189,
+    "category": "Slatkiši",
+    "image": "slike-v2/p189.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153027.jpg",
+      "adjustments": {},
+      "rotation": 180,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p191",
+    "brand": "Jaffa",
+    "name": "Munchmallow – Family Pack",
+    "size": "12 kom",
+    "dates": [
+      "2027-03-26"
+    ],
+    "sources": [
+      "IMG_20261215_153037.jpg",
+      "IMG_20261215_153043.jpg"
+    ],
+    "note": "",
+    "photoIndex": 191,
+    "category": "Slatkiši",
+    "image": "slike-v2/p191.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153037.jpg",
+      "adjustments": {},
+      "rotation": 270,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p193",
+    "brand": "Jaffa",
+    "name": "Munchmallow",
+    "size": "105 g",
+    "dates": [
+      "2027-03-26"
+    ],
+    "sources": [
+      "IMG_20261215_153116.jpg",
+      "IMG_20261215_153118.jpg"
+    ],
+    "note": "",
+    "photoIndex": 193,
+    "category": "Slatkiši",
+    "image": "slike-v2/p193.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153116.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p195",
+    "brand": "Oreo",
+    "name": "Original – kutija",
+    "size": "",
+    "dates": [
+      "2027-10-31"
+    ],
+    "sources": [
+      "IMG_20261215_153130.jpg",
+      "IMG_20261215_153135.jpg"
+    ],
+    "note": "",
+    "photoIndex": 195,
+    "category": "Slatkiši",
+    "image": "slike-v2/p195.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153130.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p198",
+    "brand": "McVitie’s",
+    "name": "Digestives Original – vrećica",
+    "size": "",
+    "dates": [
+      "2027-10-12"
+    ],
+    "sources": [
+      "IMG_20261215_153211.jpg",
+      "IMG_20261215_153214.jpg"
+    ],
+    "note": "",
+    "photoIndex": 198,
+    "category": "Slatkiši",
+    "image": "slike-v2/p198.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153214.jpg",
+      "adjustments": {},
+      "rotation": 270,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p199",
+    "brand": "McVitie’s",
+    "name": "Digestives Original – Maxi Pack",
+    "size": "500 g",
+    "dates": [
+      "2027-04-23"
+    ],
+    "sources": [
+      "IMG_20261215_153231.jpg",
+      "IMG_20261215_153235.jpg"
+    ],
+    "note": "",
+    "photoIndex": 199,
+    "category": "Slatkiši",
+    "image": "slike-v2/p199.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153231.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.13,
+        1,
+        0.75
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p201",
+    "brand": "McVitie’s",
+    "name": "Digestives Wholewheat",
+    "size": "",
+    "dates": [
+      "2027-07-08"
+    ],
+    "sources": [
+      "IMG_20261215_153248.jpg",
+      "IMG_20261215_153252.jpg",
+      "IMG_20261215_153300.jpg",
+      "IMG_20261215_153301.jpg"
+    ],
+    "note": "",
+    "photoIndex": 201,
+    "category": "Slatkiši",
+    "image": "slike-v2/p201.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153248.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.22,
+        1,
+        0.77
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p207",
+    "brand": "McVitie’s",
+    "name": "Digestives Original – kutija",
+    "size": "",
+    "dates": [
+      "2027-10-04"
+    ],
+    "sources": [
+      "IMG_20261215_153307.jpg",
+      "IMG_20261215_153311.jpg",
+      "IMG_20261215_153321.jpg",
+      "IMG_20261215_153324.jpg",
+      "IMG_20261215_153335.jpg",
+      "IMG_20261215_153338.jpg"
+    ],
+    "note": "",
+    "photoIndex": 207,
+    "category": "Slatkiši",
+    "image": "slike-v2/p207.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153321.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.13,
+        1,
+        0.78
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p211",
+    "brand": "McVitie’s",
+    "name": "Digestives Dark Chocolate",
+    "size": "200 g",
+    "dates": [
+      "2027-11-06"
+    ],
+    "sources": [
+      "IMG_20261215_153344.jpg",
+      "IMG_20261215_153347.jpg"
+    ],
+    "note": "",
+    "photoIndex": 211,
+    "category": "Slatkiši",
+    "image": "slike-v2/p211.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153344.jpg",
+      "adjustments": {},
+      "rotation": 270,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p217",
+    "brand": "Finesse",
+    "name": "Sandwich Cookie – vanilla",
+    "size": "",
+    "dates": [
+      "2027-02-24"
+    ],
+    "sources": [
+      "IMG_20261215_153402.jpg",
+      "IMG_20261215_153409.jpg",
+      "IMG_20261215_153410.jpg",
+      "IMG_20261215_153418.jpg",
+      "IMG_20261215_153420.jpg"
+    ],
+    "note": "",
+    "photoIndex": 217,
+    "category": "Slatkiši",
+    "image": "slike-v2/p217.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153420.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p220",
+    "brand": "Finesse",
+    "name": "Sandwich Cookie – chocolate",
+    "size": "",
+    "dates": [
+      "2027-04-12"
+    ],
+    "sources": [
+      "IMG_20261215_153427.jpg",
+      "IMG_20261215_153431.jpg",
+      "IMG_20261215_153433.jpg"
+    ],
+    "note": "",
+    "photoIndex": 220,
+    "category": "Slatkiši",
+    "image": "slike-v2/p220.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153433.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p221",
+    "brand": "Jaffa",
+    "name": "Buttero",
+    "size": "",
+    "dates": [
+      "2027-01-01"
+    ],
+    "sources": [
+      "IMG_20261215_153443.jpg",
+      "IMG_20261215_153452.jpg"
+    ],
+    "note": "",
+    "photoIndex": 221,
+    "category": "Slatkiši",
+    "image": "slike-v2/p221.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153443.jpg",
+      "adjustments": {},
+      "rotation": 270,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p223",
+    "brand": "Hrusty",
+    "name": "Chips Classic",
+    "size": "150 g",
+    "dates": [
+      "2027-04-20"
+    ],
+    "sources": [
+      "IMG_20261215_153613.jpg",
+      "IMG_20261215_153616.jpg"
+    ],
+    "note": "Datum s transportne kutije.",
+    "photoIndex": 223,
+    "category": "Grickalice",
+    "image": "slike-v2/p223.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_153613.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p230",
+    "brand": "Kviki",
+    "name": "Pereci",
+    "size": "",
+    "dates": [
+      "2027-03-18",
+      "2027-08-21",
+      "2027-09-22"
+    ],
+    "sources": [
+      "IMG_20261215_154741.jpg",
+      "IMG_20261215_154745.jpg",
+      "IMG_20261215_155445.jpg",
+      "IMG_20261215_155449.jpg",
+      "IMG_20261215_160039.jpg",
+      "IMG_20261215_160043.jpg"
+    ],
+    "note": "",
+    "photoIndex": 230,
+    "category": "Grickalice",
+    "image": "slike-v2/p230.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_154741.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p232",
+    "brand": "Pellito",
+    "name": "Peanuts – Sour Cream & Onion",
+    "size": "150 g",
+    "dates": [
+      "2027-03-09"
+    ],
+    "sources": [
+      "IMG_20261215_154753.jpg",
+      "IMG_20261215_154801.jpg"
+    ],
+    "note": "",
+    "photoIndex": 232,
+    "category": "Grickalice",
+    "image": "slike-v2/p232.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_154753.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p234",
+    "brand": "Hrusty",
+    "name": "Pistacija slana – veliko pakiranje",
+    "size": "",
+    "dates": [
+      "2027-12-09"
+    ],
+    "sources": [
+      "IMG_20261215_154816.jpg",
+      "IMG_20261215_154821.jpg"
+    ],
+    "note": "",
+    "photoIndex": 234,
+    "category": "Grickalice",
+    "image": "slike-v2/p234.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_154816.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p236",
+    "brand": "Pellito",
+    "name": "Peanuts – Honey Mustard",
+    "size": "150 g",
+    "dates": [
+      "2027-10-05"
+    ],
+    "sources": [
+      "IMG_20261215_154836.jpg",
+      "IMG_20261215_154839.jpg"
+    ],
+    "note": "",
+    "photoIndex": 236,
+    "category": "Grickalice",
+    "image": "slike-v2/p236.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_154836.jpg",
+      "adjustments": {},
+      "rotation": 270,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p238",
+    "brand": "Hrusty",
+    "name": "Pumpkin Seeds – slane",
+    "size": "200 g",
+    "dates": [
+      "2027-10-13"
+    ],
+    "sources": [
+      "IMG_20261215_154850.jpg",
+      "IMG_20261215_154854.jpg"
+    ],
+    "note": "",
+    "photoIndex": 238,
+    "category": "Grickalice",
+    "image": "slike-v2/p238.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_154850.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p247",
+    "brand": "Kviki",
+    "name": "Gric slani",
+    "size": "100 g",
+    "dates": [
+      "2027-04-25"
+    ],
+    "sources": [
+      "IMG_20261215_155223.jpg",
+      "IMG_20261215_155226.jpg"
+    ],
+    "note": "",
+    "photoIndex": 247,
+    "category": "Grickalice",
+    "image": "slike-v2/p247.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155223.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p249",
+    "brand": "Pellito",
+    "name": "Peanuts – Barbecue",
+    "size": "150 g",
+    "dates": [
+      "2027-11-03"
+    ],
+    "sources": [
+      "IMG_20261215_155235.jpg",
+      "IMG_20261215_155237.jpg"
+    ],
+    "note": "",
+    "photoIndex": 249,
+    "category": "Grickalice",
+    "image": "slike-v2/p249.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155235.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p251",
+    "brand": "Mogyi",
+    "name": "Crasssh! Original – Chili",
+    "size": "60 g",
+    "dates": [
+      "2027-04-29"
+    ],
+    "sources": [
+      "IMG_20261215_155244.jpg",
+      "IMG_20261215_155253.jpg"
+    ],
+    "note": "",
+    "photoIndex": 251,
+    "category": "Grickalice",
+    "image": "slike-v2/p251.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155244.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p253",
+    "brand": "La Grana",
+    "name": "Bundeva – pečena slana",
+    "size": "80 g",
+    "dates": [
+      "2027-05-31"
+    ],
+    "sources": [
+      "IMG_20261215_155315.jpg",
+      "IMG_20261215_155320.jpg"
+    ],
+    "note": "",
+    "photoIndex": 253,
+    "category": "Grickalice",
+    "image": "slike-v2/p253.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155315.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p255",
+    "brand": "Mogyi",
+    "name": "Sunflower Seeds – slane",
+    "size": "80 g",
+    "dates": [
+      "2027-04-23"
+    ],
+    "sources": [
+      "IMG_20261215_155329.jpg",
+      "IMG_20261215_155335.jpg"
+    ],
+    "note": "",
+    "photoIndex": 255,
+    "category": "Grickalice",
+    "image": "slike-v2/p255.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155329.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p257",
+    "brand": "Hrusty",
+    "name": "Cheese Rings",
+    "size": "",
+    "dates": [
+      "2027-05-26"
+    ],
+    "sources": [
+      "IMG_20261215_155344.jpg",
+      "IMG_20261215_155350.jpg"
+    ],
+    "note": "",
+    "photoIndex": 257,
+    "category": "Grickalice",
+    "image": "slike-v2/p257.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155344.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p260",
+    "brand": "Hrusty",
+    "name": "Tornado – paprika",
+    "size": "",
+    "dates": [
+      "2027-02-11"
+    ],
+    "sources": [
+      "IMG_20261215_155404.jpg",
+      "IMG_20261215_155406.jpg"
+    ],
+    "note": "",
+    "photoIndex": 260,
+    "category": "Grickalice",
+    "image": "slike-v2/p260.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155406.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p261",
+    "brand": "Clipsy",
+    "name": "Chicken Drums Mix",
+    "size": "30 g",
+    "dates": [
+      "2027-05-02"
+    ],
+    "sources": [
+      "IMG_20261215_155416.jpg",
+      "IMG_20261215_155418.jpg"
+    ],
+    "note": "",
+    "photoIndex": 261,
+    "category": "Grickalice",
+    "image": "slike-v2/p261.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155416.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p263",
+    "brand": "Mogyi",
+    "name": "Peanuts – pečeni slani",
+    "size": "150 g",
+    "dates": [
+      "2027-06-18"
+    ],
+    "sources": [
+      "IMG_20261215_155430.jpg",
+      "IMG_20261215_155432.jpg"
+    ],
+    "note": "",
+    "photoIndex": 263,
+    "category": "Grickalice",
+    "image": "slike-v2/p263.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155430.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p268",
+    "brand": "Kviki",
+    "name": "Gric slani",
+    "size": "50 g",
+    "dates": [
+      "2027-03-20"
+    ],
+    "sources": [
+      "IMG_20261215_155458.jpg",
+      "IMG_20261215_155500.jpg"
+    ],
+    "note": "",
+    "photoIndex": 268,
+    "category": "Grickalice",
+    "image": "slike-v2/p268.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155500.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p269",
+    "brand": "Mogyi",
+    "name": "Protein Mix",
+    "size": "70 g",
+    "dates": [
+      "2027-07-29"
+    ],
+    "sources": [
+      "IMG_20261215_155508.jpg",
+      "IMG_20261215_155523.jpg"
+    ],
+    "note": "",
+    "photoIndex": 269,
+    "category": "Grickalice",
+    "image": "slike-v2/p269.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155508.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p271",
+    "brand": "Mogyi",
+    "name": "Fit Mix",
+    "size": "70 g",
+    "dates": [
+      "2027-07-23"
+    ],
+    "sources": [
+      "IMG_20261215_155531.jpg",
+      "IMG_20261215_155538.jpg"
+    ],
+    "note": "",
+    "photoIndex": 271,
+    "category": "Grickalice",
+    "image": "slike-v2/p271.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155531.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p273",
+    "brand": "Hrusty",
+    "name": "Flips Rings – Peanut",
+    "size": "72 g",
+    "dates": [
+      "2027-07-17"
+    ],
+    "sources": [
+      "IMG_20261215_155547.jpg",
+      "IMG_20261215_155550.jpg"
+    ],
+    "note": "",
+    "photoIndex": 273,
+    "category": "Grickalice",
+    "image": "slike-v2/p273.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155547.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p275",
+    "brand": "TUC",
+    "name": "Bake Rolls – Sea Salt",
+    "size": "80 g",
+    "dates": [
+      "2027-06-28"
+    ],
+    "sources": [
+      "IMG_20261215_155607.jpg",
+      "IMG_20261215_155609.jpg"
+    ],
+    "note": "",
+    "photoIndex": 275,
+    "category": "Grickalice",
+    "image": "slike-v2/p275.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155607.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p277",
+    "brand": "TUC",
+    "name": "Bake Rolls – Tomato & Olive",
+    "size": "80 g",
+    "dates": [
+      "2027-06-15"
+    ],
+    "sources": [
+      "IMG_20261215_155625.jpg",
+      "IMG_20261215_155629.jpg"
+    ],
+    "note": "",
+    "photoIndex": 277,
+    "category": "Grickalice",
+    "image": "slike-v2/p277.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155625.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p279",
+    "brand": "TUC",
+    "name": "Bake Rolls – Pizza",
+    "size": "80 g",
+    "dates": [
+      "2027-07-25"
+    ],
+    "sources": [
+      "IMG_20261215_155642.jpg",
+      "IMG_20261215_155646.jpg"
+    ],
+    "note": "",
+    "photoIndex": 279,
+    "category": "Grickalice",
+    "image": "slike-v2/p279.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155642.jpg",
+      "adjustments": {},
+      "rotation": 270,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p281",
+    "brand": "TUC",
+    "name": "Bake Rolls – Garlic",
+    "size": "80 g",
+    "dates": [
+      "2027-02-26"
+    ],
+    "sources": [
+      "IMG_20261215_155658.jpg",
+      "IMG_20261215_155702.jpg"
+    ],
+    "note": "",
+    "photoIndex": 281,
+    "category": "Grickalice",
+    "image": "slike-v2/p281.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155658.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p283",
+    "brand": "Lorenz",
+    "name": "Nic Nac’s",
+    "size": "125 g",
+    "dates": [
+      "2027-06-29"
+    ],
+    "sources": [
+      "IMG_20261215_155712.jpg",
+      "IMG_20261215_155715.jpg"
+    ],
+    "note": "",
+    "photoIndex": 283,
+    "category": "Grickalice",
+    "image": "slike-v2/p283.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155712.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p288",
+    "brand": "Chio",
+    "name": "Cashews – roasted & salted",
+    "size": "125 g",
+    "dates": [
+      "2027-06-10",
+      "2027-08-10"
+    ],
+    "sources": [
+      "IMG_20261215_155729.jpg",
+      "IMG_20261215_155731.jpg",
+      "IMG_20261215_155740.jpg",
+      "IMG_20261215_155742.jpg"
+    ],
+    "note": "",
+    "photoIndex": 288,
+    "category": "Grickalice",
+    "image": "slike-v2/p288.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155742.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p289",
+    "brand": "Chio",
+    "name": "Pistachios – roasted & salted",
+    "size": "125 g",
+    "dates": [
+      "2027-09-22"
+    ],
+    "sources": [
+      "IMG_20261215_155756.jpg",
+      "IMG_20261215_155758.jpg",
+      "IMG_20261215_155808.jpg"
+    ],
+    "note": "",
+    "photoIndex": 289,
+    "category": "Grickalice",
+    "image": "slike-v2/p289.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155756.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p292",
+    "brand": "Chio",
+    "name": "Kikiriki suhoprženi",
+    "size": "250 g",
+    "dates": [
+      "2027-10-07"
+    ],
+    "sources": [
+      "IMG_20261215_155820.jpg",
+      "IMG_20261215_155822.jpg",
+      "IMG_20261215_155824.jpg"
+    ],
+    "note": "",
+    "photoIndex": 292,
+    "category": "Grickalice",
+    "image": "slike-v2/p292.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155820.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p295",
+    "brand": "Chio",
+    "name": "Kikiriki slani",
+    "size": "250 g",
+    "dates": [
+      "2027-08-20",
+      "2027-09-30"
+    ],
+    "sources": [
+      "IMG_20261215_155835.jpg",
+      "IMG_20261215_155837.jpg",
+      "IMG_20261215_155846.jpg",
+      "IMG_20261215_155924.jpg",
+      "IMG_20261215_155928.jpg"
+    ],
+    "note": "",
+    "photoIndex": 295,
+    "category": "Grickalice",
+    "image": "slike-v2/p295.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155835.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p300",
+    "brand": "Chio",
+    "name": "Kikiriki ekstra prženi",
+    "size": "250 g",
+    "dates": [
+      "2027-10-06"
+    ],
+    "sources": [
+      "IMG_20261215_155853.jpg",
+      "IMG_20261215_155857.jpg",
+      "IMG_20261215_155902.jpg",
+      "IMG_20261215_155912.jpg"
+    ],
+    "note": "",
+    "photoIndex": 300,
+    "category": "Grickalice",
+    "image": "slike-v2/p300.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155902.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p304",
+    "brand": "Chio",
+    "name": "Kikiriki slani",
+    "size": "125 g",
+    "dates": [
+      "2027-08-20"
+    ],
+    "sources": [
+      "IMG_20261215_155944.jpg",
+      "IMG_20261215_155949.jpg"
+    ],
+    "note": "",
+    "photoIndex": 304,
+    "category": "Grickalice",
+    "image": "slike-v2/p304.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_155944.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p308",
+    "brand": "Chio",
+    "name": "Kikiriki suhoprženi",
+    "size": "125 g",
+    "dates": [
+      "2027-08-07",
+      "2027-09-22"
+    ],
+    "sources": [
+      "IMG_20261215_155957.jpg",
+      "IMG_20261215_160000.jpg",
+      "IMG_20261215_160006.jpg",
+      "IMG_20261215_160008.jpg"
+    ],
+    "note": "",
+    "photoIndex": 308,
+    "category": "Grickalice",
+    "image": "slike-v2/p308.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160006.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p312",
+    "brand": "Kviki",
+    "name": "Ribice s makom",
+    "size": "",
+    "dates": [
+      "2027-02-07",
+      "2027-06-11"
+    ],
+    "sources": [
+      "IMG_20261215_160015.jpg",
+      "IMG_20261215_160022.jpg",
+      "IMG_20261215_160029.jpg",
+      "IMG_20261215_160032.jpg"
+    ],
+    "note": "",
+    "photoIndex": 312,
+    "category": "Grickalice",
+    "image": "slike-v2/p312.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160029.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p316",
+    "brand": "Lorenz",
+    "name": "Curly Peanut Classic",
+    "size": "120 g",
+    "dates": [
+      "2027-06-29"
+    ],
+    "sources": [
+      "IMG_20261215_160057.jpg",
+      "IMG_20261215_160101.jpg"
+    ],
+    "note": "",
+    "photoIndex": 316,
+    "category": "Grickalice",
+    "image": "slike-v2/p316.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160057.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p321",
+    "brand": "Smoki",
+    "name": "WOW – Peanut Filling",
+    "size": "70 g",
+    "dates": [
+      "2027-04-11",
+      "2027-06-24"
+    ],
+    "sources": [
+      "IMG_20261215_160120.jpg",
+      "IMG_20261215_160123.jpg",
+      "IMG_20261215_160128.jpg",
+      "IMG_20261215_160130.jpg",
+      "IMG_20261215_160135.jpg"
+    ],
+    "note": "",
+    "photoIndex": 321,
+    "category": "Grickalice",
+    "image": "slike-v2/p321.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160130.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p327",
+    "brand": "Hrusty",
+    "name": "Flips Peanut",
+    "size": "40 g",
+    "dates": [
+      "2027-04-14",
+      "2027-05-08"
+    ],
+    "sources": [
+      "IMG_20261215_160141.jpg",
+      "IMG_20261215_160144.jpg",
+      "IMG_20261215_160149.jpg",
+      "IMG_20261215_160153.jpg",
+      "IMG_20261215_160155.jpg"
+    ],
+    "note": "",
+    "photoIndex": 327,
+    "category": "Grickalice",
+    "image": "slike-v2/p327.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160155.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p328",
+    "brand": "Minions",
+    "name": "Maissstangen – slani",
+    "size": "75 g",
+    "dates": [
+      "2027-03-08"
+    ],
+    "sources": [
+      "IMG_20261215_160201.jpg",
+      "IMG_20261215_160205.jpg"
+    ],
+    "note": "",
+    "photoIndex": 328,
+    "category": "Grickalice",
+    "image": "slike-v2/p328.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160201.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p330",
+    "brand": "BobI",
+    "name": "Rings – kikiriki",
+    "size": "70 g",
+    "dates": [
+      "2027-06-12"
+    ],
+    "sources": [
+      "IMG_20261215_160209.jpg",
+      "IMG_20261215_160218.jpg"
+    ],
+    "note": "",
+    "photoIndex": 330,
+    "category": "Grickalice",
+    "image": "slike-v2/p330.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160209.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p332",
+    "brand": "Smoki",
+    "name": "Smoki3 – Chilli Lime",
+    "size": "",
+    "dates": [
+      "2027-05-20"
+    ],
+    "sources": [
+      "IMG_20261215_160229.jpg",
+      "IMG_20261215_160231.jpg"
+    ],
+    "note": "",
+    "photoIndex": 332,
+    "category": "Grickalice",
+    "image": "slike-v2/p332.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160229.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p334",
+    "brand": "Smoki",
+    "name": "Smoki3 – Yummy Cheese",
+    "size": "",
+    "dates": [
+      "2027-07-10"
+    ],
+    "sources": [
+      "IMG_20261215_160243.jpg",
+      "IMG_20261215_160246.jpg"
+    ],
+    "note": "",
+    "photoIndex": 334,
+    "category": "Grickalice",
+    "image": "slike-v2/p334.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160243.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p338",
+    "brand": "Smoki",
+    "name": "Smoki3 – Teriyaki Chicken",
+    "size": "",
+    "dates": [
+      "2027-06-30"
+    ],
+    "sources": [
+      "IMG_20261215_160250.jpg",
+      "IMG_20261215_160253.jpg",
+      "IMG_20261215_160257.jpg",
+      "IMG_20261215_160259.jpg"
+    ],
+    "note": "",
+    "photoIndex": 338,
+    "category": "Grickalice",
+    "image": "slike-v2/p338.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160257.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p340",
+    "brand": "Kviki",
+    "name": "Štapići – veliko pakiranje",
+    "size": "",
+    "dates": [
+      "2027-09-10"
+    ],
+    "sources": [
+      "IMG_20261215_160310.jpg",
+      "IMG_20261215_160315.jpg",
+      "IMG_20261215_160321.jpg"
+    ],
+    "note": "",
+    "photoIndex": 340,
+    "category": "Grickalice",
+    "image": "slike-v2/p340.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160310.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p346",
+    "brand": "Kviki",
+    "name": "Štapići",
+    "size": "50 g",
+    "dates": [
+      "2027-09-12"
+    ],
+    "sources": [
+      "IMG_20261215_160330.jpg",
+      "IMG_20261215_160333.jpg",
+      "IMG_20261215_160339.jpg",
+      "IMG_20261215_160344.jpg",
+      "IMG_20261215_160347.jpg"
+    ],
+    "note": "",
+    "photoIndex": 346,
+    "category": "Grickalice",
+    "image": "slike-v2/p346.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160344.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p348",
+    "brand": "Hrusty",
+    "name": "Kikiriki Classic slani",
+    "size": "100 g",
+    "dates": [
+      "2027-02-18"
+    ],
+    "sources": [
+      "IMG_20261215_160352.jpg",
+      "IMG_20261215_160356.jpg"
+    ],
+    "note": "",
+    "photoIndex": 348,
+    "category": "Grickalice",
+    "image": "slike-v2/p348.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160352.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p350",
+    "brand": "Hrusty",
+    "name": "Kikiriki Classic slani",
+    "size": "200 g",
+    "dates": [
+      "2027-08-16"
+    ],
+    "sources": [
+      "IMG_20261215_160409.jpg",
+      "IMG_20261215_160414.jpg"
+    ],
+    "note": "",
+    "photoIndex": 350,
+    "category": "Grickalice",
+    "image": "slike-v2/p350.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160409.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p352",
+    "brand": "Hrusty",
+    "name": "Kikiriki Classic slani",
+    "size": "500 g",
+    "dates": [
+      "2027-07-29"
+    ],
+    "sources": [
+      "IMG_20261215_160422.jpg",
+      "IMG_20261215_160425.jpg"
+    ],
+    "note": "",
+    "photoIndex": 352,
+    "category": "Grickalice",
+    "image": "slike-v2/p352.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160422.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p354",
+    "brand": "Hrusty",
+    "name": "Kikiriki Classic – limenka",
+    "size": "185 g",
+    "dates": [
+      "2027-11-05",
+      "2028-03-15"
+    ],
+    "sources": [
+      "IMG_20261215_160435.jpg",
+      "IMG_20261215_160441.jpg",
+      "IMG_20261215_160450.jpg"
+    ],
+    "note": "",
+    "photoIndex": 354,
+    "category": "Grickalice",
+    "image": "slike-v2/p354.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160435.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p357",
+    "brand": "Hrusty",
+    "name": "Kikiriki Coated – paprika",
+    "size": "150 g",
+    "dates": [
+      "2027-09-16"
+    ],
+    "sources": [
+      "IMG_20261215_160502.jpg",
+      "IMG_20261215_160505.jpg"
+    ],
+    "note": "",
+    "photoIndex": 357,
+    "category": "Grickalice",
+    "image": "slike-v2/p357.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160502.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p359",
+    "brand": "Hrusty",
+    "name": "Kikiriki Coated – sour cream & onion",
+    "size": "150 g",
+    "dates": [
+      "2027-07-15"
+    ],
+    "sources": [
+      "IMG_20261215_160515.jpg",
+      "IMG_20261215_160517.jpg"
+    ],
+    "note": "",
+    "photoIndex": 359,
+    "category": "Grickalice",
+    "image": "slike-v2/p359.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160515.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p363",
+    "brand": "Hrusty",
+    "name": "Kikiriki Coated – chilli",
+    "size": "150 g",
+    "dates": [
+      "2027-06-24"
+    ],
+    "sources": [
+      "IMG_20261215_160526.jpg",
+      "IMG_20261215_160533.jpg",
+      "IMG_20261215_160535.jpg"
+    ],
+    "note": "",
+    "photoIndex": 363,
+    "category": "Grickalice",
+    "image": "slike-v2/p363.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160535.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p364",
+    "brand": "Hrusty",
+    "name": "Kikiriki Coated Mix",
+    "size": "300 g",
+    "dates": [
+      "2027-06-17"
+    ],
+    "sources": [
+      "IMG_20261215_160539.jpg",
+      "IMG_20261215_160542.jpg"
+    ],
+    "note": "",
+    "photoIndex": 364,
+    "category": "Grickalice",
+    "image": "slike-v2/p364.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_160539.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p368",
+    "brand": "Maretti",
+    "name": "Bruschette – Fine Cheese Selection",
+    "size": "70 g",
+    "dates": [
+      "2027-08-09"
+    ],
+    "sources": [
+      "IMG_20261215_160555.jpg",
+      "IMG_20261215_160603.jpg",
+      "IMG_20261215_161326.jpg",
+      "IMG_20261215_161330.jpg"
+    ],
+    "note": "",
+    "photoIndex": 368,
+    "category": "Grickalice",
+    "image": "slike-v2/p368.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161326.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p370",
+    "brand": "Maretti",
+    "name": "Bruschette – Mediterranean Vegetables",
+    "size": "70 g",
+    "dates": [
+      "2027-08-25"
+    ],
+    "sources": [
+      "IMG_20261215_161333.jpg",
+      "IMG_20261215_161335.jpg"
+    ],
+    "note": "",
+    "photoIndex": 370,
+    "category": "Grickalice",
+    "image": "slike-v2/p370.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161333.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p372",
+    "brand": "Maretti",
+    "name": "Bruschette – Sour Cream & Onion",
+    "size": "70 g",
+    "dates": [
+      "2027-08-04"
+    ],
+    "sources": [
+      "IMG_20261215_161339.jpg",
+      "IMG_20261215_161341.jpg"
+    ],
+    "note": "",
+    "photoIndex": 372,
+    "category": "Grickalice",
+    "image": "slike-v2/p372.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161339.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p374",
+    "brand": "Maretti",
+    "name": "Bruschette – Tomato, Olives & Oregano",
+    "size": "70 g",
+    "dates": [
+      "2027-10-11"
+    ],
+    "sources": [
+      "IMG_20261215_161345.jpg",
+      "IMG_20261215_161347.jpg"
+    ],
+    "note": "",
+    "photoIndex": 374,
+    "category": "Grickalice",
+    "image": "slike-v2/p374.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161345.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p376",
+    "brand": "Maretti",
+    "name": "Bruschette – Pizza",
+    "size": "70 g",
+    "dates": [
+      "2027-10-15"
+    ],
+    "sources": [
+      "IMG_20261215_161352.jpg",
+      "IMG_20261215_161354.jpg"
+    ],
+    "note": "",
+    "photoIndex": 376,
+    "category": "Grickalice",
+    "image": "slike-v2/p376.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161352.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p378",
+    "brand": "Elephant",
+    "name": "Squeezed Pretzels – Black & White Sesame",
+    "size": "180 g",
+    "dates": [
+      "2027-07-09"
+    ],
+    "sources": [
+      "IMG_20261215_161421.jpg",
+      "IMG_20261215_161425.jpg"
+    ],
+    "note": "",
+    "photoIndex": 378,
+    "category": "Grickalice",
+    "image": "slike-v2/p378.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161421.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p380",
+    "brand": "Elephant",
+    "name": "Squeezed Pretzels – Sea Salt XXL",
+    "size": "300 g",
+    "dates": [
+      "2027-11-16"
+    ],
+    "sources": [
+      "IMG_20261215_161432.jpg",
+      "IMG_20261215_161435.jpg"
+    ],
+    "note": "",
+    "photoIndex": 380,
+    "category": "Grickalice",
+    "image": "slike-v2/p380.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161432.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p382",
+    "brand": "Elephant",
+    "name": "Squeezed Pretzels – Sea Salt",
+    "size": "80 g",
+    "dates": [
+      "2027-10-18"
+    ],
+    "sources": [
+      "IMG_20261215_161444.jpg",
+      "IMG_20261215_161447.jpg",
+      "IMG_20261215_161452.jpg"
+    ],
+    "note": "",
+    "photoIndex": 382,
+    "category": "Grickalice",
+    "image": "slike-v2/p382.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161444.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p385",
+    "brand": "Elephant",
+    "name": "Squeezed Pretzels – Black & White Sesame",
+    "size": "80 g",
+    "dates": [
+      "2027-06-14"
+    ],
+    "sources": [
+      "IMG_20261215_161504.jpg",
+      "IMG_20261215_161521.jpg",
+      "IMG_20261215_161527.jpg",
+      "IMG_20261215_161528.jpg"
+    ],
+    "note": "",
+    "photoIndex": 385,
+    "category": "Grickalice",
+    "image": "slike-v2/p385.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161504.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p389",
+    "brand": "Pop Corn",
+    "name": "Microwave Popcorn – salted",
+    "size": "240 g (3 × 80 g)",
+    "dates": [
+      "2027-06-05"
+    ],
+    "sources": [
+      "IMG_20261215_161534.jpg",
+      "IMG_20261215_161540.jpg"
+    ],
+    "note": "",
+    "photoIndex": 389,
+    "category": "Grickalice",
+    "image": "slike-v2/p389.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161534.jpg",
+      "adjustments": {},
+      "rotation": 270,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p391",
+    "brand": "Mogyi",
+    "name": "Micro Pop ×3 – butter",
+    "size": "",
+    "dates": [
+      "2028-07-23"
+    ],
+    "sources": [
+      "IMG_20261215_161547.jpg",
+      "IMG_20261215_161549.jpg"
+    ],
+    "note": "",
+    "photoIndex": 391,
+    "category": "Grickalice",
+    "image": "slike-v2/p391.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161547.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p393",
+    "brand": "Mogyi",
+    "name": "Micro Pop ×3 – salted",
+    "size": "",
+    "dates": [
+      "2028-02-05",
+      "2028-04-15"
+    ],
+    "sources": [
+      "IMG_20261215_161556.jpg",
+      "IMG_20261215_161559.jpg",
+      "IMG_20261215_161608.jpg"
+    ],
+    "note": "",
+    "photoIndex": 393,
+    "category": "Grickalice",
+    "image": "slike-v2/p393.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161556.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p396",
+    "brand": "Chio",
+    "name": "Micro Popcorn – Salt",
+    "size": "3 × 80 g",
+    "dates": [
+      "2027-07-07",
+      "2027-09-28"
+    ],
+    "sources": [
+      "IMG_20261215_161617.jpg",
+      "IMG_20261215_161626.jpg",
+      "IMG_20261215_161637.jpg"
+    ],
+    "note": "",
+    "photoIndex": 396,
+    "category": "Grickalice",
+    "image": "slike-v2/p396.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161617.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p399",
+    "brand": "Hrusty",
+    "name": "Popcorn Butter",
+    "size": "300 g (3 × 1)",
+    "dates": [
+      "2027-10-25"
+    ],
+    "sources": [
+      "IMG_20261215_161649.jpg",
+      "IMG_20261215_161654.jpg"
+    ],
+    "note": "",
+    "photoIndex": 399,
+    "category": "Grickalice",
+    "image": "slike-v2/p399.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161649.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p401",
+    "brand": "Hrusty",
+    "name": "Popcorn Salted",
+    "size": "300 g (3 × 1)",
+    "dates": [
+      "2027-10-25"
+    ],
+    "sources": [
+      "IMG_20261215_161702.jpg",
+      "IMG_20261215_161705.jpg"
+    ],
+    "note": "",
+    "photoIndex": 401,
+    "category": "Grickalice",
+    "image": "slike-v2/p401.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161702.jpg",
+      "adjustments": {},
+      "rotation": 180,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p405",
+    "brand": "Hrusty",
+    "name": "Twister slani",
+    "size": "",
+    "dates": [
+      "2027-07-01"
+    ],
+    "sources": [
+      "IMG_20261215_161711.jpg",
+      "IMG_20261215_161714.jpg",
+      "IMG_20261215_161726.jpg",
+      "IMG_20261215_161727.jpg"
+    ],
+    "note": "",
+    "photoIndex": 405,
+    "category": "Grickalice",
+    "image": "slike-v2/p405.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161726.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p407",
+    "brand": "Chio",
+    "name": "SticklettI Original",
+    "size": "190 g",
+    "dates": [
+      "2027-07-12"
+    ],
+    "sources": [
+      "IMG_20261215_161743.jpg",
+      "IMG_20261215_161747.jpg"
+    ],
+    "note": "",
+    "photoIndex": 407,
+    "category": "Grickalice",
+    "image": "slike-v2/p407.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161743.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p409",
+    "brand": "Saltas",
+    "name": "Štapići – morska sol",
+    "size": "45 g",
+    "dates": [
+      "2027-10-21"
+    ],
+    "sources": [
+      "IMG_20261215_161804.jpg",
+      "IMG_20261215_161824.jpg"
+    ],
+    "note": "",
+    "photoIndex": 409,
+    "category": "Grickalice",
+    "image": "slike-v2/p409.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161804.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p411",
+    "brand": "Saltas",
+    "name": "Štapići – morska sol",
+    "size": "220 g",
+    "dates": [
+      "2027-08-17"
+    ],
+    "sources": [
+      "IMG_20261215_161835.jpg",
+      "IMG_20261215_161838.jpg"
+    ],
+    "note": "",
+    "photoIndex": 411,
+    "category": "Grickalice",
+    "image": "slike-v2/p411.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161835.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p416",
+    "brand": "Saltas",
+    "name": "Punjeni štapići – kikiriki",
+    "size": "160 g (4 × 40 g)",
+    "dates": [
+      "2027-10-06"
+    ],
+    "sources": [
+      "IMG_20261215_161842.jpg",
+      "IMG_20261215_161845.jpg",
+      "IMG_20261215_161854.jpg",
+      "IMG_20261215_161856.jpg"
+    ],
+    "note": "",
+    "photoIndex": 416,
+    "category": "Grickalice",
+    "image": "slike-v2/p416.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161856.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p420",
+    "brand": "Smoki",
+    "name": "Original – manje pakiranje",
+    "size": "",
+    "dates": [
+      "2027-04-04"
+    ],
+    "sources": [
+      "IMG_20261215_161901.jpg",
+      "IMG_20261215_161906.jpg",
+      "IMG_20261215_161910.jpg",
+      "IMG_20261215_161928.jpg",
+      "IMG_20261215_161930.jpg"
+    ],
+    "note": "",
+    "photoIndex": 420,
+    "category": "Grickalice",
+    "image": "slike-v2/p420.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161928.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p422",
+    "brand": "Hrusty",
+    "name": "Flips – paprika",
+    "size": "",
+    "dates": [
+      "2027-04-12",
+      "2027-05-13"
+    ],
+    "sources": [
+      "IMG_20261215_161938.jpg",
+      "IMG_20261215_161941.jpg",
+      "IMG_20261215_161950.jpg"
+    ],
+    "note": "",
+    "photoIndex": 422,
+    "category": "Grickalice",
+    "image": "slike-v2/p422.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_161938.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p425",
+    "brand": "Hrusty",
+    "name": "Flips – corn",
+    "size": "",
+    "dates": [
+      "2027-05-29"
+    ],
+    "sources": [
+      "IMG_20261215_162115.jpg",
+      "IMG_20261215_162119.jpg",
+      "IMG_20261215_162129.jpg"
+    ],
+    "note": "",
+    "photoIndex": 425,
+    "category": "Grickalice",
+    "image": "slike-v2/p425.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162115.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p428",
+    "brand": "BobI",
+    "name": "Flips – kikiriki, promotivna vrećica",
+    "size": "",
+    "dates": [
+      "2027-04-18"
+    ],
+    "sources": [
+      "IMG_20261215_162138.jpg",
+      "IMG_20261215_162147.jpg"
+    ],
+    "note": "",
+    "photoIndex": 428,
+    "category": "Grickalice",
+    "image": "slike-v2/p428.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162138.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p430",
+    "brand": "BobI",
+    "name": "Flips – kikiriki",
+    "size": "",
+    "dates": [
+      "2027-07-17"
+    ],
+    "sources": [
+      "IMG_20261215_162213.jpg",
+      "IMG_20261215_162218.jpg"
+    ],
+    "note": "",
+    "photoIndex": 430,
+    "category": "Grickalice",
+    "image": "slike-v2/p430.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162213.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p432",
+    "brand": "Smoki",
+    "name": "Original – veće pakiranje",
+    "size": "",
+    "dates": [
+      "2027-04-14"
+    ],
+    "sources": [
+      "IMG_20261215_162224.jpg",
+      "IMG_20261215_162228.jpg",
+      "IMG_20261215_162234.jpg"
+    ],
+    "note": "",
+    "photoIndex": 432,
+    "category": "Grickalice",
+    "image": "slike-v2/p432.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162224.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p437",
+    "brand": "Trik",
+    "name": "Štapići punjeni kikirikijem",
+    "size": "",
+    "dates": [
+      "2027-09-08",
+      "2027-10-20"
+    ],
+    "sources": [
+      "IMG_20261215_162240.jpg",
+      "IMG_20261215_162245.jpg",
+      "IMG_20261215_162253.jpg",
+      "IMG_20261215_162257.jpg"
+    ],
+    "note": "",
+    "photoIndex": 437,
+    "category": "Grickalice",
+    "image": "slike-v2/p437.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162253.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p439",
+    "brand": "Trik",
+    "name": "Mix",
+    "size": "300 g",
+    "dates": [
+      "2027-09-08"
+    ],
+    "sources": [
+      "IMG_20261215_162308.jpg",
+      "IMG_20261215_162312.jpg"
+    ],
+    "note": "",
+    "photoIndex": 439,
+    "category": "Grickalice",
+    "image": "slike-v2/p439.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162308.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p441",
+    "brand": "Croco",
+    "name": "Crackers – salt",
+    "size": "400 g",
+    "dates": [
+      "2027-11-01"
+    ],
+    "sources": [
+      "IMG_20261215_162324.jpg",
+      "IMG_20261215_162330.jpg"
+    ],
+    "note": "",
+    "photoIndex": 441,
+    "category": "Grickalice",
+    "image": "slike-v2/p441.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162324.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p443",
+    "brand": "Croco",
+    "name": "Brezel Crackers Mix",
+    "size": "500 g",
+    "dates": [
+      "2027-09-18"
+    ],
+    "sources": [
+      "IMG_20261215_162337.jpg",
+      "IMG_20261215_162342.jpg"
+    ],
+    "note": "",
+    "photoIndex": 443,
+    "category": "Grickalice",
+    "image": "slike-v2/p443.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162337.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p448",
+    "brand": "Kraš",
+    "name": "Vic slani krekeri",
+    "size": "150 g",
+    "dates": [
+      "2028-02-02",
+      "2028-03-24"
+    ],
+    "sources": [
+      "IMG_20261215_162352.jpg",
+      "IMG_20261215_162356.jpg",
+      "IMG_20261215_162405.jpg",
+      "IMG_20261215_162408.jpg"
+    ],
+    "note": "",
+    "photoIndex": 448,
+    "category": "Grickalice",
+    "image": "slike-v2/p448.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162408.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p451",
+    "brand": "Hrusty",
+    "name": "Popcorn Salted – kanta",
+    "size": "",
+    "dates": [
+      "2027-10-10"
+    ],
+    "sources": [
+      "IMG_20261215_162417.jpg",
+      "IMG_20261215_162420.jpg",
+      "IMG_20261215_162422.jpg",
+      "IMG_20261215_162431.jpg"
+    ],
+    "note": "",
+    "photoIndex": 451,
+    "category": "Grickalice",
+    "image": "slike-v2/p451.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162422.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p453",
+    "brand": "Hrusty",
+    "name": "Popcorn slani",
+    "size": "125 g",
+    "dates": [
+      "2027-05-09"
+    ],
+    "sources": [
+      "IMG_20261215_162439.jpg",
+      "IMG_20261215_162442.jpg"
+    ],
+    "note": "",
+    "photoIndex": 453,
+    "category": "Grickalice",
+    "image": "slike-v2/p453.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162439.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p457",
+    "brand": "Chio",
+    "name": "Popcorn Salt",
+    "size": "75 g",
+    "dates": [
+      "2027-05-03"
+    ],
+    "sources": [
+      "IMG_20261215_162449.jpg",
+      "IMG_20261215_162454.jpg",
+      "IMG_20261215_162459.jpg",
+      "IMG_20261215_162502.jpg"
+    ],
+    "note": "",
+    "photoIndex": 457,
+    "category": "Grickalice",
+    "image": "slike-v2/p457.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162459.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p459",
+    "brand": "BobI",
+    "name": "Kokice slane",
+    "size": "",
+    "dates": [
+      "2027-11-30"
+    ],
+    "sources": [
+      "IMG_20261215_162509.jpg",
+      "IMG_20261215_162513.jpg"
+    ],
+    "note": "",
+    "photoIndex": 459,
+    "category": "Grickalice",
+    "image": "slike-v2/p459.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162509.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p461",
+    "brand": "Dulcetti",
+    "name": "Taralli – Onion",
+    "size": "300 g",
+    "dates": [
+      "2027-05-30"
+    ],
+    "sources": [
+      "IMG_20261215_162519.jpg",
+      "IMG_20261215_162527.jpg"
+    ],
+    "note": "",
+    "photoIndex": 461,
+    "category": "Grickalice",
+    "image": "slike-v2/p461.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162519.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p464",
+    "brand": "Dulcetti",
+    "name": "Taralli – Classic",
+    "size": "300 g",
+    "dates": [
+      "2027-10-27"
+    ],
+    "sources": [
+      "IMG_20261215_162538.jpg",
+      "IMG_20261215_162540.jpg",
+      "IMG_20261215_162544.jpg"
+    ],
+    "note": "",
+    "photoIndex": 464,
+    "category": "Grickalice",
+    "image": "slike-v2/p464.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162540.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p467",
+    "brand": "Dulcetti",
+    "name": "Taralli – Mediterraneo",
+    "size": "300 g",
+    "dates": [
+      "2027-05-30"
+    ],
+    "sources": [
+      "IMG_20261215_162550.jpg",
+      "IMG_20261215_162551.jpg",
+      "IMG_20261215_162558.jpg"
+    ],
+    "note": "",
+    "photoIndex": 467,
+    "category": "Grickalice",
+    "image": "slike-v2/p467.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162551.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p473",
+    "brand": "TUC",
+    "name": "Cheese",
+    "size": "100 g",
+    "dates": [
+      "2027-05-31",
+      "2027-07-31"
+    ],
+    "sources": [
+      "IMG_20261215_162612.jpg",
+      "IMG_20261215_162616.jpg",
+      "IMG_20261215_162628.jpg",
+      "IMG_20261215_162634.jpg",
+      "IMG_20261215_162636.jpg"
+    ],
+    "note": "",
+    "photoIndex": 473,
+    "category": "Grickalice",
+    "image": "slike-v2/p473.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162636.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.1,
+        0.2,
+        0.95,
+        0.75
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p478",
+    "brand": "TUC",
+    "name": "Paprika",
+    "size": "100 g",
+    "dates": [
+      "2027-02-28",
+      "2027-05-02"
+    ],
+    "sources": [
+      "IMG_20261215_162644.jpg",
+      "IMG_20261215_162647.jpg",
+      "IMG_20261215_162655.jpg",
+      "IMG_20261215_162659.jpg",
+      "IMG_20261215_162701.jpg",
+      "IMG_20261215_162708.jpg"
+    ],
+    "note": "",
+    "photoIndex": 478,
+    "category": "Grickalice",
+    "image": "slike-v2/p478.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162701.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.15,
+        0.12,
+        1,
+        0.77
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p480",
+    "brand": "TUC",
+    "name": "Sour Cream & Onion",
+    "size": "100 g",
+    "dates": [
+      "2027-02-28"
+    ],
+    "sources": [
+      "IMG_20261215_162722.jpg",
+      "IMG_20261215_162732.jpg",
+      "IMG_20261215_162740.jpg"
+    ],
+    "note": "",
+    "photoIndex": 480,
+    "category": "Grickalice",
+    "image": "slike-v2/p480.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162722.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.19,
+        1,
+        0.79
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p483",
+    "brand": "TUC",
+    "name": "Smoky Bacon",
+    "size": "100 g",
+    "dates": [
+      "2027-03-31"
+    ],
+    "sources": [
+      "IMG_20261215_162748.jpg",
+      "IMG_20261215_162753.jpg",
+      "IMG_20261215_162807.jpg"
+    ],
+    "note": "",
+    "photoIndex": 483,
+    "category": "Grickalice",
+    "image": "slike-v2/p483.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162748.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.18,
+        1,
+        0.77
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p487",
+    "brand": "TUC",
+    "name": "Original",
+    "size": "100 g",
+    "dates": [
+      "2027-01-31",
+      "2027-06-30",
+      "2027-08-31"
+    ],
+    "sources": [
+      "IMG_20261215_162800.jpg",
+      "IMG_20261215_162811.jpg",
+      "IMG_20261215_162813.jpg",
+      "IMG_20261215_162822.jpg"
+    ],
+    "note": "",
+    "photoIndex": 487,
+    "category": "Grickalice",
+    "image": "slike-v2/p487.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162811.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.2,
+        1,
+        0.76
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p490",
+    "brand": "TUC",
+    "name": "Original Family Pack",
+    "size": "300 g (3 × 100 g)",
+    "dates": [
+      "2027-06-30"
+    ],
+    "sources": [
+      "IMG_20261215_162832.jpg",
+      "IMG_20261215_162837.jpg",
+      "IMG_20261215_162845.jpg"
+    ],
+    "note": "",
+    "photoIndex": 490,
+    "category": "Grickalice",
+    "image": "slike-v2/p490.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162832.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p493",
+    "brand": "Gran Pavesi",
+    "name": "Il Cracker Salato",
+    "size": "250 g",
+    "dates": [
+      "2027-03-26"
+    ],
+    "sources": [
+      "IMG_20261215_162911.jpg",
+      "IMG_20261215_162916.jpg",
+      "IMG_20261215_162919.jpg"
+    ],
+    "note": "",
+    "photoIndex": 493,
+    "category": "Grickalice",
+    "image": "slike-v2/p493.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162911.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0,
+        0.06,
+        1,
+        0.82
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p496",
+    "brand": "Valledoro",
+    "name": "Saltelli Grissini – ružmarin",
+    "size": "100 g",
+    "dates": [
+      "2026-12-24"
+    ],
+    "sources": [
+      "IMG_20261215_162940.jpg",
+      "IMG_20261215_163002.jpg"
+    ],
+    "note": "",
+    "photoIndex": 496,
+    "category": "Grickalice",
+    "image": "slike-v2/p496.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_162940.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p500",
+    "brand": "Amor di Pane",
+    "name": "Grissini Classico",
+    "size": "125 g",
+    "dates": [
+      "2027-04-27"
+    ],
+    "sources": [
+      "IMG_20261215_163103.jpg",
+      "IMG_20261215_163113.jpg",
+      "IMG_20261215_163122.jpg"
+    ],
+    "note": "",
+    "photoIndex": 500,
+    "category": "Grickalice",
+    "image": "slike-v2/p500.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163122.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.19,
+        0.04,
+        0.86,
+        0.92
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p502",
+    "brand": "Amor di Pane",
+    "name": "Grissini – okus za provjeru",
+    "size": "",
+    "dates": [
+      "2027-06-09"
+    ],
+    "sources": [
+      "IMG_20261215_163136.jpg",
+      "IMG_20261215_163138.jpg"
+    ],
+    "note": "Provjeriti okus i pripadnost roka; na prednjoj strani piše Classico.",
+    "photoIndex": 502,
+    "category": "Grickalice",
+    "image": "slike-v2/p502.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163138.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.15,
+        0.08,
+        0.92,
+        0.92
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p503",
+    "brand": "Amor di Pane",
+    "name": "Grissini – sesamo",
+    "size": "125 g",
+    "dates": [
+      "2027-04-24"
+    ],
+    "sources": [
+      "IMG_20261215_163149.jpg",
+      "IMG_20261215_163156.jpg"
+    ],
+    "note": "",
+    "photoIndex": 503,
+    "category": "Grickalice",
+    "image": "slike-v2/p503.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163149.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.16,
+        0.06,
+        0.87,
+        0.94
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p505",
+    "brand": "Dulcetti",
+    "name": "Grissini – Rosemary & Olive Oil",
+    "size": "170 g",
+    "dates": [
+      "2027-09-08"
+    ],
+    "sources": [
+      "IMG_20261215_163203.jpg",
+      "IMG_20261215_163208.jpg"
+    ],
+    "note": "",
+    "photoIndex": 505,
+    "category": "Grickalice",
+    "image": "slike-v2/p505.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163203.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p507",
+    "brand": "Dulcetti",
+    "name": "Grissini – Sesame",
+    "size": "170 g",
+    "dates": [
+      "2027-09-21"
+    ],
+    "sources": [
+      "IMG_20261215_163222.jpg",
+      "IMG_20261215_163225.jpg",
+      "IMG_20261215_163233.jpg"
+    ],
+    "note": "",
+    "photoIndex": 507,
+    "category": "Grickalice",
+    "image": "slike-v2/p507.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163222.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p510",
+    "brand": "Dulcetti",
+    "name": "Grissini – Classic",
+    "size": "170 g",
+    "dates": [
+      "2027-09-15",
+      "2027-10-01"
+    ],
+    "sources": [
+      "IMG_20261215_163240.jpg",
+      "IMG_20261215_163242.jpg",
+      "IMG_20261215_163248.jpg"
+    ],
+    "note": "",
+    "photoIndex": 510,
+    "category": "Grickalice",
+    "image": "slike-v2/p510.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163240.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p513",
+    "brand": "Hrusty",
+    "name": "Party Cracker",
+    "size": "",
+    "dates": [
+      "2027-12-12"
+    ],
+    "sources": [
+      "IMG_20261215_163311.jpg",
+      "IMG_20261215_163319.jpg"
+    ],
+    "note": "",
+    "photoIndex": 513,
+    "category": "Grickalice",
+    "image": "slike-v2/p513.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163311.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p515",
+    "brand": "Hrusty",
+    "name": "Peanut Salted Sticks",
+    "size": "200 g",
+    "dates": [
+      "2027-10-01"
+    ],
+    "sources": [
+      "IMG_20261215_163325.jpg",
+      "IMG_20261215_163329.jpg"
+    ],
+    "note": "",
+    "photoIndex": 515,
+    "category": "Grickalice",
+    "image": "slike-v2/p515.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163325.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p517",
+    "brand": "Hrusty",
+    "name": "Salted Pretzels",
+    "size": "220 g",
+    "dates": [
+      "2027-09-08"
+    ],
+    "sources": [
+      "IMG_20261215_163339.jpg",
+      "IMG_20261215_163342.jpg"
+    ],
+    "note": "",
+    "photoIndex": 517,
+    "category": "Grickalice",
+    "image": "slike-v2/p517.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163339.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p520",
+    "brand": "Hrusty",
+    "name": "Salted Sticks",
+    "size": "220 g",
+    "dates": [
+      "2027-08-24",
+      "2027-09-08"
+    ],
+    "sources": [
+      "IMG_20261215_163349.jpg",
+      "IMG_20261215_163353.jpg",
+      "IMG_20261215_163356.jpg"
+    ],
+    "note": "",
+    "photoIndex": 520,
+    "category": "Grickalice",
+    "image": "slike-v2/p520.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163353.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p522",
+    "brand": "Hrusty",
+    "name": "Salted Sticks",
+    "size": "45 g",
+    "dates": [
+      "2027-02-19",
+      "2027-07-22"
+    ],
+    "sources": [
+      "IMG_20261215_163401.jpg",
+      "IMG_20261215_163405.jpg",
+      "IMG_20261215_163424.jpg"
+    ],
+    "note": "",
+    "photoIndex": 522,
+    "category": "Grickalice",
+    "image": "slike-v2/p522.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163401.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p525",
+    "brand": "Smoki",
+    "name": "Original – Party Pack",
+    "size": "",
+    "dates": [
+      "2027-04-10"
+    ],
+    "sources": [
+      "IMG_20261215_163435.jpg",
+      "IMG_20261215_163441.jpg"
+    ],
+    "note": "",
+    "photoIndex": 525,
+    "category": "Grickalice",
+    "image": "slike-v2/p525.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163435.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p527",
+    "brand": "BobI",
+    "name": "Flips – kikiriki",
+    "size": "120 g",
+    "dates": [
+      "2027-06-27"
+    ],
+    "sources": [
+      "IMG_20261215_163448.jpg",
+      "IMG_20261215_163453.jpg"
+    ],
+    "note": "",
+    "photoIndex": 527,
+    "category": "Grickalice",
+    "image": "slike-v2/p527.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163448.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p529",
+    "brand": "BobI",
+    "name": "Flips – dvostruko pakiranje",
+    "size": "",
+    "dates": [
+      "2027-02-14",
+      "2027-03-22"
+    ],
+    "sources": [
+      "IMG_20261215_163459.jpg",
+      "IMG_20261215_163505.jpg",
+      "IMG_20261215_163512.jpg"
+    ],
+    "note": "",
+    "photoIndex": 529,
+    "category": "Grickalice",
+    "image": "slike-v2/p529.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163459.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p532",
+    "brand": "Gusto",
+    "name": "Pufuleți",
+    "size": "85 g",
+    "dates": [
+      "2027-06-07"
+    ],
+    "sources": [
+      "IMG_20261215_163519.jpg",
+      "IMG_20261215_163524.jpg"
+    ],
+    "note": "",
+    "photoIndex": 532,
+    "category": "Grickalice",
+    "image": "slike-v2/p532.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163519.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p534",
+    "brand": "Pringles",
+    "name": "Original",
+    "size": "",
+    "dates": [
+      "2028-01-09"
+    ],
+    "sources": [
+      "IMG_20261215_163530.jpg",
+      "IMG_20261215_163546.jpg"
+    ],
+    "note": "",
+    "photoIndex": 534,
+    "category": "Grickalice",
+    "image": "slike-v2/p534.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163530.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p536",
+    "brand": "Pringles",
+    "name": "Santa’s Secret Flavour",
+    "size": "",
+    "dates": [
+      "2027-09-27"
+    ],
+    "sources": [
+      "IMG_20261215_163552.jpg",
+      "IMG_20261215_163556.jpg"
+    ],
+    "note": "",
+    "photoIndex": 536,
+    "category": "Grickalice",
+    "image": "slike-v2/p536.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163552.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p538",
+    "brand": "Pringles",
+    "name": "Sour Cream & Onion",
+    "size": "",
+    "dates": [
+      "2027-12-26"
+    ],
+    "sources": [
+      "IMG_20261215_163605.jpg",
+      "IMG_20261215_163612.jpg",
+      "IMG_20261215_163620.jpg",
+      "IMG_20261215_163627.jpg"
+    ],
+    "note": "",
+    "photoIndex": 538,
+    "category": "Grickalice",
+    "image": "slike-v2/p538.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163605.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p542",
+    "brand": "Kandit",
+    "name": "Kandi Milk Choco",
+    "size": "80 g",
+    "dates": [
+      "2027-11-27"
+    ],
+    "sources": [
+      "IMG_20261215_163648.jpg",
+      "IMG_20261215_163652.jpg"
+    ],
+    "note": "",
+    "photoIndex": 542,
+    "category": "Slatkiši",
+    "image": "slike-v2/p542.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163648.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p544",
+    "brand": "Kandit",
+    "name": "Kandi Milky Plus",
+    "size": "90 g",
+    "dates": [
+      "2027-12-12"
+    ],
+    "sources": [
+      "IMG_20261215_163658.jpg",
+      "IMG_20261215_163701.jpg"
+    ],
+    "note": "",
+    "photoIndex": 544,
+    "category": "Slatkiši",
+    "image": "slike-v2/p544.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_163658.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p546",
+    "brand": "Kandit",
+    "name": "Kandi Confettino",
+    "size": "100 g",
+    "dates": [
+      "2028-02-03"
+    ],
+    "sources": [
+      "IMG_20261215_164107.jpg",
+      "IMG_20261215_164111.jpg"
+    ],
+    "note": "",
+    "photoIndex": 546,
+    "category": "Slatkiši",
+    "image": "slike-v2/p546.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_164107.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p548",
+    "brand": "Kandit",
+    "name": "Kandi Big Milk Choco",
+    "size": "240 g",
+    "dates": [
+      "2028-01-26"
+    ],
+    "sources": [
+      "IMG_20261215_164117.jpg",
+      "IMG_20261215_164121.jpg"
+    ],
+    "note": "",
+    "photoIndex": 548,
+    "category": "Slatkiši",
+    "image": "slike-v2/p548.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_164117.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p550",
+    "brand": "Kandit",
+    "name": "Kandi Big Hazelnut Pieces",
+    "size": "250 g",
+    "dates": [
+      "2027-09-03"
+    ],
+    "sources": [
+      "IMG_20261215_164126.jpg",
+      "IMG_20261215_164129.jpg"
+    ],
+    "note": "",
+    "photoIndex": 550,
+    "category": "Slatkiši",
+    "image": "slike-v2/p550.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_164126.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p554",
+    "brand": "Kandit",
+    "name": "Kandi Big Saltas",
+    "size": "250 g",
+    "dates": [
+      "2027-10-27"
+    ],
+    "sources": [
+      "IMG_20261215_164144.jpg",
+      "IMG_20261215_164146.jpg"
+    ],
+    "note": "",
+    "photoIndex": 554,
+    "category": "Slatkiši",
+    "image": "slike-v2/p554.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_164144.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p556",
+    "brand": "Kandit",
+    "name": "Kandi Big Whole Nuts",
+    "size": "250 g",
+    "dates": [
+      "2027-10-22"
+    ],
+    "sources": [
+      "IMG_20261215_164152.jpg",
+      "IMG_20261215_164155.jpg"
+    ],
+    "note": "",
+    "photoIndex": 556,
+    "category": "Slatkiši",
+    "image": "slike-v2/p556.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_164152.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p558",
+    "brand": "Kandit",
+    "name": "Kandi Big Petit Beurre Choco",
+    "size": "250 g",
+    "dates": [
+      "2028-01-28"
+    ],
+    "sources": [
+      "IMG_20261215_164200.jpg",
+      "IMG_20261215_164203.jpg",
+      "IMG_20261215_164204.jpg"
+    ],
+    "note": "",
+    "photoIndex": 558,
+    "category": "Slatkiši",
+    "image": "slike-v2/p558.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_164200.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p561",
+    "brand": "Kandit",
+    "name": "Kandi Big Tutti Frutti",
+    "size": "250 g",
+    "dates": [
+      "2027-10-28"
+    ],
+    "sources": [
+      "IMG_20261215_164209.jpg",
+      "IMG_20261215_164212.jpg"
+    ],
+    "note": "",
+    "photoIndex": 561,
+    "category": "Slatkiši",
+    "image": "slike-v2/p561.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_164209.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  },
+  {
+    "id": "p563",
+    "brand": "Kandit",
+    "name": "Kandi Tutti Frutti",
+    "size": "80 g",
+    "dates": [
+      "2027-11-04"
+    ],
+    "sources": [
+      "IMG_20261215_164216.jpg",
+      "IMG_20261215_164219.jpg"
+    ],
+    "note": "",
+    "photoIndex": 563,
+    "category": "Slatkiši",
+    "image": "slike-v2/p563.webp",
+    "recipe": {
+      "version": 1,
+      "source": "IMG_20261215_164216.jpg",
+      "adjustments": {},
+      "rotation": 0,
+      "crop": [
+        0.02,
+        0.025,
+        0.98,
+        0.93
+      ],
+      "drawings": []
+    }
+  }
+]
